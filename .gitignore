@@ -36,8 +36,10 @@ AGENTS.md
 .DS_Store
 Thumbs.db
 
-# Claude
-.claude/
+# Claude — local by default; the shared SessionStart hook is the exception.
+.claude/*
+!.claude/settings.json
+!.claude/hooks/
 
 # Internal context (not for public repo)
 .context.md
